@@ -34,7 +34,7 @@ while cap.isOpened():
     person_results = person_model.predict(
         frame,
         classes=[0],
-        conf=0.25,
+        conf=0.15,
         imgsz=1280,
         iou=0.5,
         verbose=False
@@ -54,7 +54,7 @@ while cap.isOpened():
         head_x1 = px1 - int(pw * 0.1)
         head_y1 = py1 - int(ph * 0.1)
         head_x2 = px2 + int(pw * 0.1)
-        head_y2 = py1 + int(ph * 0.32)
+        head_y2 = py1 + int(ph * 0.50)
 
         head_regions.append(
             (head_x1, head_y1, head_x2, head_y2)
